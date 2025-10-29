@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Les éléments de formulaire</title>
+        <link rel="stylesheet" href="les_elements_formulaires.css">
+    </head>
+    <body>
+        <form action="" method="get" class="form-example">
+            <textarea id="demande" name="votre demande" rows="5" cols="33">Ecrivez votre demande ici...
+            </textarea>
+            
+            <button>Exemple</button>
+            
+            <select>
+                <option value="">--Choisir une option--</option>
+                    <option value="Option 1">Option 1</option>
+                    <option value="Option 2">Option 3</option>
+                    <option value="Option 3">Option 3</option>
+            </select>
+            
+        </form>
+
+
+        <h2>Les inputs</h2>
+        <div>	
+            <p>Bouton</p>
+            <input class="styled" type="button" value="Add to favorites" />
+        </div>
+
+        <div>	
+            <p>Coche</p>
+            <input type="checkbox" id="scales" name="scales" checked />
+        </div>
+
+        <div>	
+            <p>Choisir une couleur</p>
+            <input type="color" id="head" name="head" value="#e66465" />
+        </div>
+
+        <div>	
+            <p>Choisir une date</p>
+            <input type="date" id="start" name="trip-start" value="2018-07-22" min="2018-01-01" max="2018-12-31" />
+        </div>
+
+        <div>	
+            <p>Champ e-mail</p>
+            <input type="email" id="email" pattern=".+@example\.com" size="30" required />
+        </div>
+
+        <div>	
+            <p>Ajouter un fichier</p>
+            <input type="file" id="avatar" name="avatar" accept="image/png, image/jpeg" />
+        </div>
+            
+        <div>	
+            <p>Mettre une image en bouton</p>
+            <input type="image" id="image" alt="Login" src="/media/examples/login-button.png" />
+        </div>
+            
+        <div>	
+            <p>Choisir un nombre</p>
+            <input type="number" id="tentacles" name="tentacles" min="10" max="100" />
+        </div>
+
+        <div>	
+            <p>Entrer un mot de passe</p>
+            <input type="password" id="pass" name="password" minlength="8" required />
+        </div>
+
+        <div>	
+            <p>Ajouter un bouton radio</p>
+            <input type="radio" id="huey" name="drone" value="huey" checked />  <label for="huey">Huey</label>
+            <input type="radio" id="huey" name="drone" value="huey" checked /> 
+            <label for="huey">Huey</label>
+        </div>	
+
+        <div>	
+            <p>Ajoute range</p>
+            <input type="range" id="volume" name="volume" min="0" max="11" />
+        </div>	
+
+        <div>	
+            <p>Ajouter un bouton réinitialiser</p>
+            <input type="reset" value="Reset" />
+        </div>	
+
+        <div>	
+            <p>Champs de recherche</p>
+            <input type="search" id="site-search" name="q" />
+        </div>	
+
+        <div>	
+            <p>Bouton envoyer</p>
+            <input type="submit" value="Envoyer le formulaire" />
+        </div>	
+
+        <div>	
+            <p>Ajouter un numéro de telephone</p>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required />
+        </div>	
+
+        <div>	
+            <p>Champ texte</p>
+            <input type="text" id="name" name="name" required minlength="4" maxlength="8" size="10" />
+        </div>	
+
+        <div>	
+            <p>Champ heure/minute</p>
+        <input type="time" id="appt" name="appt" min="09:00" max="18:00" required />
+        </div>	
+
+        <div>	
+            <p>Champ adresse web</p>
+            <input type="url" name="url" id="url" placeholder="https://example.com" pattern="https://.*" size="30" required />
+        </div>	
+
+
+    </body>
+</html>
